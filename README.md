@@ -78,6 +78,8 @@ STOCK_BOOT=/path/to/stock_boot.img python3 ../scripts/mkboot.py out/arch/arm64/b
 
 ## 刷入方法
 
+> Release 附件下载后文件名为 `chopin-SUSFS2-fix27.img`，改回 `chopin-SUSFS2-修复27.img` 即可（内容一致，下文按中文名书写）。
+
 ```bash
 # 解锁 BL 并备份原厂 boot 分区后
 fastboot flash boot chopin-SUSFS2-修复27.img
@@ -92,7 +94,7 @@ dd if=/sdcard/chopin-SUSFS2-修复27.img of=/dev/block/by-name/boot_a   # 或 bo
 
 ## 发布
 
-Release 附件：`chopin-SUSFS2-修复27.img`
+Release 附件：`chopin-SUSFS2-fix27.img`（即 `chopin-SUSFS2-修复27.img`，GitHub 附件名不支持中文，故用 fix27）
 
 - 大小：134,217,728 字节（128 MB）
 - SHA256：`9EF0AF0A61BE230DA06A7B03C6B028BF366C976DD03B1CFC34DDECAD913CE061`
